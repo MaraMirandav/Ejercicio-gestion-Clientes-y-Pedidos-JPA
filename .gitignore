@@ -1,0 +1,16 @@
+# Archivos compilados
+bin/
+*.class
+
+# Configuraciones de IDE (VS Code, Eclipse, IntelliJ)
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+*.iml
+.idea/
+
+# Sistemas operativos
+.DS_Store
+Thumbs.db
